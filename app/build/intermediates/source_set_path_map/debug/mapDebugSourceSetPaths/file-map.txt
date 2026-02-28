@@ -1,0 +1,63 @@
+com.om.project.app-savedstate-1.2.1-0 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\0073221d11183017933576c9937d56f8\transformed\savedstate-1.2.1\res
+com.om.project.app-emoji2-1.3.0-1 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\121861209a366fd0dde550037493722b\transformed\emoji2-1.3.0\res
+com.om.project.app-lifecycle-viewmodel-savedstate-2.8.4-2 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\19214631c044669d02f26384687e9bd3\transformed\lifecycle-viewmodel-savedstate-2.8.4\res
+com.om.project.app-runtime-release-3 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\1a56579d4de7b576a96af933d27bdceb\transformed\runtime-release\res
+com.om.project.app-navigation-compose-2.7.7-4 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\239703f499fab1533d6fd8213c575360\transformed\navigation-compose-2.7.7\res
+com.om.project.app-foundation-layout-release-5 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\275c83261762f4ed2d4e382d397f2168\transformed\foundation-layout-release\res
+com.om.project.app-lifecycle-livedata-2.8.4-6 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\28c630bf212f73df09eb30c033958f48\transformed\lifecycle-livedata-2.8.4\res
+com.om.project.app-navigation-runtime-ktx-2.7.7-7 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\303e398aca0bee9098e7c87de231d087\transformed\navigation-runtime-ktx-2.7.7\res
+com.om.project.app-material-release-8 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\3433ed673eb6ebe81656af2d977276be\transformed\material-release\res
+com.om.project.app-ui-geometry-release-9 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\35a642e58c051040bfd9181e25fc6348\transformed\ui-geometry-release\res
+com.om.project.app-material-ripple-release-10 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\3c8d5cf9581f844924de6f15e66fa117\transformed\material-ripple-release\res
+com.om.project.app-ui-release-11 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\3e3fdc33f848a1a0359e245d249a21a8\transformed\ui-release\res
+com.om.project.app-lifecycle-viewmodel-ktx-2.8.4-12 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\45b41ecd203595ef60dc29d3a7248add\transformed\lifecycle-viewmodel-ktx-2.8.4\res
+com.om.project.app-sqlite-framework-2.4.0-13 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\49c6409470a324ba4ab3853de3cda26e\transformed\sqlite-framework-2.4.0\res
+com.om.project.app-lifecycle-process-2.8.4-14 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\4cb07806f2cbaf24e70c62cbbacd3bd4\transformed\lifecycle-process-2.8.4\res
+com.om.project.app-fragment-1.5.1-15 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\4f3839e439792296a1f1f1fd244fe4aa\transformed\fragment-1.5.1\res
+com.om.project.app-activity-ktx-1.9.1-16 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\4f84bf98fd3698316e6ec7ad27d7b5d8\transformed\activity-ktx-1.9.1\res
+com.om.project.app-navigation-common-2.7.7-17 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\56b5ae7e757acac143bf9a69e61e1ce5\transformed\navigation-common-2.7.7\res
+com.om.project.app-material-icons-core-release-18 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\577465e156883624e0e53e6678ff1a6e\transformed\material-icons-core-release\res
+com.om.project.app-ui-graphics-release-19 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\57a3746cdfe74632bccd8c3f47351ef2\transformed\ui-graphics-release\res
+com.om.project.app-lifecycle-viewmodel-compose-release-20 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\5a165ea1cd29923c6e1f89dfa6b9d2ad\transformed\lifecycle-viewmodel-compose-release\res
+com.om.project.app-core-runtime-2.2.0-21 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\613778d218bde6b0087f10afdaf58155\transformed\core-runtime-2.2.0\res
+com.om.project.app-lifecycle-runtime-ktx-release-22 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\6943111f23052816d52fc1fa0ae0fa34\transformed\lifecycle-runtime-ktx-release\res
+com.om.project.app-room-ktx-2.6.1-23 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\73d52e26439765fc86f9f54138becfc1\transformed\room-ktx-2.6.1\res
+com.om.project.app-lifecycle-runtime-release-24 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\7a702095a7ef6372dae2a3657461ddfd\transformed\lifecycle-runtime-release\res
+com.om.project.app-lifecycle-viewmodel-release-25 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\7d27d9d7e165e7b8902aa98e35c31448\transformed\lifecycle-viewmodel-release\res
+com.om.project.app-core-1.13.1-26 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\85bc04e2f6f329311f455d547a4b9602\transformed\core-1.13.1\res
+com.om.project.app-ui-util-release-27 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\88ef6e396b0dba632a5d44333d635b36\transformed\ui-util-release\res
+com.om.project.app-profileinstaller-1.3.1-28 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\8de5ceaf2584d69e36bbe7d763415598\transformed\profileinstaller-1.3.1\res
+com.om.project.app-annotation-experimental-1.4.0-29 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\8eef3f8a6ebebb7b95ce9e5b1721b823\transformed\annotation-experimental-1.4.0\res
+com.om.project.app-material3-release-30 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\9048ad7da5ef2fda7f1828fda2c580b6\transformed\material3-release\res
+com.om.project.app-animation-core-release-31 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\92ce3eb45e46ef48bffac0c4d3d9b8e7\transformed\animation-core-release\res
+com.om.project.app-navigation-runtime-2.7.7-32 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\953f169c50ba72ee7ea859b4b1f5afe5\transformed\navigation-runtime-2.7.7\res
+com.om.project.app-ui-tooling-preview-release-33 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\981b7b5a5c9df550b896600060128fa5\transformed\ui-tooling-preview-release\res
+com.om.project.app-material-icons-extended-release-34 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\9abbc90a249e4d46663a38ff30d790bf\transformed\material-icons-extended-release\res
+com.om.project.app-runtime-saveable-release-35 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\9e2cfd5796aa01285abfb873c4c2029a\transformed\runtime-saveable-release\res
+com.om.project.app-startup-runtime-1.1.1-36 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\acb6d71c3303d6da13eb83434ef05f99\transformed\startup-runtime-1.1.1\res
+com.om.project.app-ui-test-manifest-1.6.8-37 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\ad52af6e8f12d08293cbcdc53dde8fd8\transformed\ui-test-manifest-1.6.8\res
+com.om.project.app-ui-unit-release-38 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\af07c7ab4b8d9838711c1ae2283f5843\transformed\ui-unit-release\res
+com.om.project.app-customview-poolingcontainer-1.0.0-39 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\af4bcf0779873f5cadac0ec2fb4a8a39\transformed\customview-poolingcontainer-1.0.0\res
+com.om.project.app-savedstate-ktx-1.2.1-40 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\b2ad48e6237584f92c65db54dceaeba7\transformed\savedstate-ktx-1.2.1\res
+com.om.project.app-lifecycle-livedata-core-ktx-2.8.4-41 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\bc30b3c8f2f9640256221aa499690406\transformed\lifecycle-livedata-core-ktx-2.8.4\res
+com.om.project.app-navigation-common-ktx-2.7.7-42 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\bf5095d07e1b288c49cf2f0d683fe934\transformed\navigation-common-ktx-2.7.7\res
+com.om.project.app-core-ktx-1.13.1-43 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\c2934ed8b6777a1d048c9390297e55c0\transformed\core-ktx-1.13.1\res
+com.om.project.app-activity-1.9.1-44 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\c53355b9b337d9ec4589d2c9faa08f03\transformed\activity-1.9.1\res
+com.om.project.app-lifecycle-livedata-core-2.8.4-45 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\c94ad1403032d3651ad15f3baafe494c\transformed\lifecycle-livedata-core-2.8.4\res
+com.om.project.app-ui-tooling-data-release-46 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\d09b0dd361874b123203fc2373e81dd7\transformed\ui-tooling-data-release\res
+com.om.project.app-hilt-navigation-1.2.0-47 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\d3e477495c6e459de379ce9de78b29c7\transformed\hilt-navigation-1.2.0\res
+com.om.project.app-ui-tooling-release-48 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\d7e329eb48e90d580d88bbd113ac59a6\transformed\ui-tooling-release\res
+com.om.project.app-room-runtime-2.6.1-49 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\d9400fa50a004d954e58a101a304313b\transformed\room-runtime-2.6.1\res
+com.om.project.app-activity-compose-1.9.1-50 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\dfc7445f06cba8a5f64ae571e3244509\transformed\activity-compose-1.9.1\res
+com.om.project.app-animation-release-51 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\e4fd6df9143958f3d367cd159243c58e\transformed\animation-release\res
+com.om.project.app-hilt-navigation-compose-1.2.0-52 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\e7c1bf649fc07e25177e295dc74f5088\transformed\hilt-navigation-compose-1.2.0\res
+com.om.project.app-sqlite-2.4.0-53 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\f1aec012aa34bfc047b827486add236b\transformed\sqlite-2.4.0\res
+com.om.project.app-ui-text-release-54 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\f311eefebe6875bb49f52e5d407e0ed9\transformed\ui-text-release\res
+com.om.project.app-foundation-release-55 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\feee524326c970d65418964db0a0b291\transformed\foundation-release\res
+com.om.project.app-pngs-56 D:\Assignment jetpack\SmartStudyAlarm\SmartStudyAlarm\app\build\generated\res\pngs\debug
+com.om.project.app-resValues-57 D:\Assignment jetpack\SmartStudyAlarm\SmartStudyAlarm\app\build\generated\res\resValues\debug
+com.om.project.app-packageDebugResources-58 D:\Assignment jetpack\SmartStudyAlarm\SmartStudyAlarm\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.om.project.app-packageDebugResources-59 D:\Assignment jetpack\SmartStudyAlarm\SmartStudyAlarm\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.om.project.app-debug-60 D:\Assignment jetpack\SmartStudyAlarm\SmartStudyAlarm\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.om.project.app-debug-61 D:\Assignment jetpack\SmartStudyAlarm\SmartStudyAlarm\app\src\debug\res
+com.om.project.app-main-62 D:\Assignment jetpack\SmartStudyAlarm\SmartStudyAlarm\app\src\main\res

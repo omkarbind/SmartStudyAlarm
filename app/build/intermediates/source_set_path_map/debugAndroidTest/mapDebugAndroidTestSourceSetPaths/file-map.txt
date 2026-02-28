@@ -1,0 +1,35 @@
+com.om.project.test.app-savedstate-1.2.1-0 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\0073221d11183017933576c9937d56f8\transformed\savedstate-1.2.1\res
+com.om.project.test.app-emoji2-1.3.0-1 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\121861209a366fd0dde550037493722b\transformed\emoji2-1.3.0\res
+com.om.project.test.app-lifecycle-viewmodel-savedstate-2.8.4-2 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\19214631c044669d02f26384687e9bd3\transformed\lifecycle-viewmodel-savedstate-2.8.4\res
+com.om.project.test.app-runtime-release-3 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\1a56579d4de7b576a96af933d27bdceb\transformed\runtime-release\res
+com.om.project.test.app-ui-geometry-release-4 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\35a642e58c051040bfd9181e25fc6348\transformed\ui-geometry-release\res
+com.om.project.test.app-ui-release-5 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\3e3fdc33f848a1a0359e245d249a21a8\transformed\ui-release\res
+com.om.project.test.app-lifecycle-viewmodel-ktx-2.8.4-6 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\45b41ecd203595ef60dc29d3a7248add\transformed\lifecycle-viewmodel-ktx-2.8.4\res
+com.om.project.test.app-lifecycle-process-2.8.4-7 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\4cb07806f2cbaf24e70c62cbbacd3bd4\transformed\lifecycle-process-2.8.4\res
+com.om.project.test.app-activity-ktx-1.9.1-8 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\4f84bf98fd3698316e6ec7ad27d7b5d8\transformed\activity-ktx-1.9.1\res
+com.om.project.test.app-ui-graphics-release-9 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\57a3746cdfe74632bccd8c3f47351ef2\transformed\ui-graphics-release\res
+com.om.project.test.app-ui-test-release-10 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\5c765c6c1a71778bdb8d9bd5775ddd0c\transformed\ui-test-release\res
+com.om.project.test.app-core-runtime-2.2.0-11 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\613778d218bde6b0087f10afdaf58155\transformed\core-runtime-2.2.0\res
+com.om.project.test.app-lifecycle-runtime-ktx-release-12 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\6943111f23052816d52fc1fa0ae0fa34\transformed\lifecycle-runtime-ktx-release\res
+com.om.project.test.app-lifecycle-runtime-release-13 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\7a702095a7ef6372dae2a3657461ddfd\transformed\lifecycle-runtime-release\res
+com.om.project.test.app-lifecycle-viewmodel-release-14 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\7d27d9d7e165e7b8902aa98e35c31448\transformed\lifecycle-viewmodel-release\res
+com.om.project.test.app-core-1.13.1-15 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\85bc04e2f6f329311f455d547a4b9602\transformed\core-1.13.1\res
+com.om.project.test.app-ui-util-release-16 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\88ef6e396b0dba632a5d44333d635b36\transformed\ui-util-release\res
+com.om.project.test.app-profileinstaller-1.3.1-17 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\8de5ceaf2584d69e36bbe7d763415598\transformed\profileinstaller-1.3.1\res
+com.om.project.test.app-annotation-experimental-1.4.0-18 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\8eef3f8a6ebebb7b95ce9e5b1721b823\transformed\annotation-experimental-1.4.0\res
+com.om.project.test.app-ui-test-junit4-release-19 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\914aa308f105bd7495e7bd6f2844d3c3\transformed\ui-test-junit4-release\res
+com.om.project.test.app-runtime-saveable-release-20 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\9e2cfd5796aa01285abfb873c4c2029a\transformed\runtime-saveable-release\res
+com.om.project.test.app-startup-runtime-1.1.1-21 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\acb6d71c3303d6da13eb83434ef05f99\transformed\startup-runtime-1.1.1\res
+com.om.project.test.app-ui-unit-release-22 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\af07c7ab4b8d9838711c1ae2283f5843\transformed\ui-unit-release\res
+com.om.project.test.app-customview-poolingcontainer-1.0.0-23 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\af4bcf0779873f5cadac0ec2fb4a8a39\transformed\customview-poolingcontainer-1.0.0\res
+com.om.project.test.app-savedstate-ktx-1.2.1-24 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\b2ad48e6237584f92c65db54dceaeba7\transformed\savedstate-ktx-1.2.1\res
+com.om.project.test.app-core-ktx-1.13.1-25 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\c2934ed8b6777a1d048c9390297e55c0\transformed\core-ktx-1.13.1\res
+com.om.project.test.app-activity-1.9.1-26 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\c53355b9b337d9ec4589d2c9faa08f03\transformed\activity-1.9.1\res
+com.om.project.test.app-lifecycle-livedata-core-2.8.4-27 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\c94ad1403032d3651ad15f3baafe494c\transformed\lifecycle-livedata-core-2.8.4\res
+com.om.project.test.app-activity-compose-1.9.1-28 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\dfc7445f06cba8a5f64ae571e3244509\transformed\activity-compose-1.9.1\res
+com.om.project.test.app-core-1.6.1-29 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\e71db4902b2158dbb12331adec44471c\transformed\core-1.6.1\res
+com.om.project.test.app-ui-text-release-30 C:\Users\OMKAR\.gradle\caches\9.0-milestone-1\transforms\f311eefebe6875bb49f52e5d407e0ed9\transformed\ui-text-release\res
+com.om.project.test.app-androidTest-31 D:\Assignment jetpack\SmartStudyAlarm\SmartStudyAlarm\app\build\generated\res\resValues\androidTest\debug
+com.om.project.test.app-mergeDebugAndroidTestResources-32 D:\Assignment jetpack\SmartStudyAlarm\SmartStudyAlarm\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.om.project.test.app-mergeDebugAndroidTestResources-33 D:\Assignment jetpack\SmartStudyAlarm\SmartStudyAlarm\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.om.project.test.app-debugAndroidTest-34 D:\Assignment jetpack\SmartStudyAlarm\SmartStudyAlarm\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

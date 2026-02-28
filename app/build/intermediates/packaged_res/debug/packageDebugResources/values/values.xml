@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="alarm_channel_desc">Notifications for Smart Study Alarm</string>
+    <string name="alarm_channel_name">Alarm Notifications</string>
+    <string name="app_name">Smart Study Alarm</string>
+    <style name="Theme.SmartStudyAlarm" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
